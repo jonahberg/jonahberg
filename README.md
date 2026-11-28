@@ -6,7 +6,7 @@ By day I'm a Senior Manager for strategic communications at WSP, working in clea
 
 On my own time I build software. I taught myself with AI, and it has grown to more than 30 repositories, most of them private, spanning aviation, weather, clean energy, geospatial analysis, health analytics, and civic technology. At work I lead AI adoption for my communications team, building the workflows, tools, and guidance the team runs on, including AI skills that put years of a client's audience research to work whenever their team drafts an email or builds a deck.
 
-Master of Public Policy · AI Business Fellow at Perplexity, 2025 · Los Angeles, Chicago roots
+Master of Public Policy · AI Business Fellow at Perplexity, 2025 · Los Angeles, California
 
 ## What I've shipped
 
