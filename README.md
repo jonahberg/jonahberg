@@ -33,7 +33,7 @@ What the forecast actually says. The National Weather Service writes a forecast 
 
 #### Open source
 
-I report and fix bugs in the tools I run. In [gbrain](https://github.com/garrytan/gbrain), the Supabase connection-pooler fix in v0.15.4 [credits my pull request](https://github.com/garrytan/gbrain/commit/fcf40a12fcb0), and two later fixes credit my bug reports ([one](https://github.com/garrytan/gbrain/commit/44f056df1a99), [two](https://github.com/garrytan/gbrain/commit/0833e68b7517)).
+I report and fix bugs in the tools I run. In [gbrain](https://github.com/garrytan/gbrain), the fix for Supabase's connection pooler shipped after [my pull request](https://github.com/garrytan/gbrain/pull/270), and two later fixes credit my bug reports ([one](https://github.com/garrytan/gbrain/commit/44f056df1a99), [two](https://github.com/garrytan/gbrain/commit/0833e68b7517)).
 
 ---
 
