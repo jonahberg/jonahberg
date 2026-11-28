@@ -1,6 +1,6 @@
 ### Jonah Berg
 
-**I make complicated things easy to understand, in words and in software.**
+**The future is electric, abundant, and complex. I help make sense of it.**
 
 By day I'm a Senior Manager for strategic communications at WSP, working in clean energy and transportation: EVs across every duty class, hydrogen, fleet electrification, and the California policy that funds it. I lead media strategy for ACT Expo, North America's largest advanced clean transportation event. My work includes outreach for the country's first utility funding for medium- and heavy-duty fleet electrification, education and outreach programs for all three of California's investor-owned utilities, and campaigns covered by The Wall Street Journal, Axios, WIRED, and Forbes.
 
